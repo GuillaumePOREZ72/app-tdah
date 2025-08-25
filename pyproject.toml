@@ -1,0 +1,15 @@
+[project]
+name = "app-tdah"
+version = "0.1.0"
+description = "Application d'aide aux personnes TDA/TDAH"
+authors = [
+    { name = "Guigui", email = "guillaumeporez@orange.com" }
+]
+requires-python = ">=3.11"
+
+dependencies = [
+    "reflex>=0.5.0",   # framework Python React-like
+]
+
+[tool.uv]
+# Permet à uv de savoir que c’est ton projet
