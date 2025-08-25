@@ -48,7 +48,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "reflex", specifier = ">=0.5.0" }]
+requires-dist = [{ name = "reflex", specifier = ">=0.8.7" }]
 
 [[package]]
 name = "async-timeout"
